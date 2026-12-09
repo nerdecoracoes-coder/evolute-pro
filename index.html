@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="ev-build" content="0f03dac1e87c"><script>(function(){try{var me=(document.querySelector("meta[name=ev-build]")||{}).content;if(!me||!/^https?:$/.test(location.protocol))return;var last=0;
+<meta name="ev-build" content="f4841bf5685b"><script>(function(){try{var me=(document.querySelector("meta[name=ev-build]")||{}).content;if(!me||!/^https?:$/.test(location.protocol))return;var last=0;
 function onLogin(){return !!document.getElementById("evolute-auth")&&!(document.body&&document.body.classList.contains("evolute-authenticated"))}
 function banner(){if(document.getElementById("ev-upd")||!document.body)return;var b=document.createElement("button");b.id="ev-upd";b.type="button";b.textContent="Nova versão disponível. Toque para atualizar";b.style.cssText="position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:2147483000;min-height:48px;border:0;border-radius:14px;background:#ff681c;color:#1a0b02;font:800 14px/1.2 system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.45)";b.onclick=function(){location.reload()};document.body.appendChild(b)}
 function chk(){if(Date.now()-last<15000)return;last=Date.now();fetch(location.pathname+"?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/name="ev-build" content="([a-f0-9]+)"/);if(!m||m[1]===me)return;if(!onLogin()){banner();return}var k="evBuildReload";try{if(sessionStorage.getItem(k)===m[1])return;sessionStorage.setItem(k,m[1])}catch(e){}location.reload()}).catch(function(){})}
@@ -296,7 +296,7 @@ window.addEventListener('message',function(e){var d=e.data;if(d&&d.type==='theme
  #evolute-auth .auth-intro{margin-bottom:20px!important}
 }
 </style>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head><body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><style>/* preenchimento automático do Android: mantém o campo escuro (sem faixa branca/azulada) */#evolute-auth .auth-field input:-webkit-autofill,#evolute-auth .auth-field input:-webkit-autofill:hover,#evolute-auth .auth-field input:-webkit-autofill:focus,#evolute-auth .auth-field input:-webkit-autofill:active{-webkit-box-shadow:0 0 0 1000px #121416 inset!important;box-shadow:0 0 0 1000px #121416 inset!important;-webkit-text-fill-color:#f6f6f6!important;caret-color:#f6f6f6;border-radius:13px!important;transition:background-color 99999s ease-out 0s!important}</style></head><body>
 <div id="evolute-auth" role="dialog" aria-modal="true" aria-label="Acesso ao Evolute Training">
   <div class="auth-shell">
     <section class="auth-screen is-active" data-auth-screen="splash">
